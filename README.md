@@ -14,7 +14,7 @@
 
 ### 📌 Pinned Highlights
 - **[SauceDemo Web QA Portfolio](https://github.com/emreylmzr/saucedemo-qa-portfolio):** 48-scenario Playwright + TypeScript suite covering E2E flows, XSS/SQLi input checks, WCAG 2.1 AA accessibility & responsive profiles, and GitHub Actions CI/CD ([Live Test Report](https://emreylmzr.github.io/saucedemo-qa-portfolio/))
--- **[Appium Android QA Portfolio](https://github.com/emreylmzr/appium-android-qa-portfolio):** Mobile E2E automation suite built with Appium 2, WebdriverIO, TypeScript, POM architecture, and GitHub Actions CI/CD ([Live Test Report](https://emreylmzr.github.io/appium-android-qa-portfolio/))
+- **[Appium Android QA Portfolio](https://github.com/emreylmzr/appium-android-qa-portfolio):** Mobile E2E automation suite built with Appium 2, WebdriverIO, TypeScript, POM architecture, and GitHub Actions CI/CD ([Live Test Report](https://emreylmzr.github.io/appium-android-qa-portfolio/))
 - **Frontend & UI Practice:** React & JavaScript projects (*Weather-of-Turkiye*, *Todo-List-React-Redux*, *Manage-Employee-React*, *BookFolio-React-ContextAPI*, *React-MovieList-Project*, *Github-API-Project*)
 
 ---
